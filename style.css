@@ -1,0 +1,14 @@
+body {
+    font-family: Arial;
+    margin: 40px;
+    background: #111;
+    color: white;
+}
+
+header {
+    text-align: center;
+}
+
+section {
+    margin-top: 40px;
+}
